@@ -1,0 +1,6 @@
+{
+  "name": "VyaparPro",
+  "description": "Mobile-first GST Billing, POS, Inventory, and Khata (Udhaar) Accounting app with UPI QR, Camera Barcode Scanner, Print Invoices, and WhatsApp integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
